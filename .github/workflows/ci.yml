@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install dependencies
-        run: pip install ruff
+        run: pip install ruff==0.17.6
       - name: Lint
         run: ruff check custom_components macapp/exporter
       - name: Format check
